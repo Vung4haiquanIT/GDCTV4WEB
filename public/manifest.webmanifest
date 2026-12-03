@@ -1,0 +1,18 @@
+{
+  "name": "GDCT V4 - Giáo Dục Chính Trị Vùng 4 Hải Quân",
+  "short_name": "GDCT V4",
+  "description": "Ứng dụng học tập, tra cứu tài liệu, truyền thanh nội bộ và kiểm tra trắc nghiệm Giáo dục Chính trị Vùng 4 Hải Quân",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FDFBF7",
+  "theme_color": "#B91C1C",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/icons/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
