@@ -14,7 +14,7 @@ import {
   where,
 } from 'firebase/firestore';
 import { signInWithEmailAndPassword, signOut, updatePassword } from 'firebase/auth';
-import { auth, db, FIREBASE_PROJECT_ID } from '../services/firebase';
+import { auth, db } from '../services/firebase';
 import {
   AudioItem,
   BannerItem,
@@ -123,7 +123,7 @@ interface AppContextValue {
 const AppContext = createContext<AppContextValue | null>(null);
 
 export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const [firebaseStatus, setFirebaseStatus] = useState<string>('INITIALIZING');
+  const [firebaseStatus, setFirebaseStatus] = useState<string>('Đang kết nối');
   const [isLoading, setIsLoading] = useState(true);
   const [userDoc, setUserDoc] = useState<UserDoc | null>(null);
   const [authLoading, setAuthLoading] = useState(false);
@@ -197,7 +197,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   // Main Firestore realtime listeners (shared with Android app)
   useEffect(() => {
     const unsubs: (() => void)[] = [];
-    setFirebaseStatus(`CONNECTED (${FIREBASE_PROJECT_ID})`);
+    setFirebaseStatus('Đã kết nối');
 
     // 1. courses
     unsubs.push(

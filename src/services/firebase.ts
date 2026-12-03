@@ -15,4 +15,3 @@ export const db =
     : getFirestore(app);
 
 export const auth = getAuth(app);
-export const FIREBASE_PROJECT_ID = firebaseConfig.projectId;

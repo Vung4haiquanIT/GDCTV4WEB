@@ -115,7 +115,7 @@ export const TrangChuView: React.FC<TrangChuViewProps> = ({
               className="w-11 h-11 rounded-full object-cover border-2 border-[#D4AF37] shrink-0"
             />
           ) : (
-            <Vung4LogoBadge size={44} className="border-2 border-[#D4AF37]" />
+            <Vung4LogoBadge size={44} />
           )}
           <div className="min-w-0">
             <p className="text-xs text-gray-500">Chào mừng đồng chí!</p>
@@ -169,7 +169,7 @@ export const TrangChuView: React.FC<TrangChuViewProps> = ({
             />
           ) : (
             <div className="w-full h-full flex flex-col items-center justify-center text-center p-6 sm:p-10 text-white">
-              <Vung4LogoBadge size={56} className="mb-3 border-2 border-[#D4AF37]" />
+              <Vung4LogoBadge size={56} className="mb-3" />
               <h2 className="text-lg sm:text-2xl font-extrabold tracking-wide text-[#FEF3C7] whitespace-pre-line">
                 {currentBanner.title}
               </h2>

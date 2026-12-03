@@ -97,7 +97,7 @@ function MainShell() {
             onClick={() => handleNavigate('trang_chu')}
             className="flex items-center gap-3 text-left cursor-pointer"
           >
-            <Vung4LogoBadge size={40} className="border-2 border-[#D4AF37]" />
+            <Vung4LogoBadge size={40} />
             <div>
               <p className="font-extrabold text-sm sm:text-base tracking-wide leading-tight">GDCT V4</p>
               <p className="text-[11px] text-[#FEF3C7]/90 leading-tight">Giáo dục Chính trị Vùng 4 Hải Quân</p>

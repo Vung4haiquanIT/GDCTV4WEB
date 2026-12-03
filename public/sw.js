@@ -1,5 +1,5 @@
-const CACHE_NAME = 'gdctv4-web-v1';
-const APP_SHELL = ['/', '/index.html', '/manifest.webmanifest', '/icons/logo.svg'];
+const CACHE_NAME = 'gdctv4-web-v2';
+const APP_SHELL = ['/', '/index.html', '/manifest.webmanifest', '/icons/logo-v4.png'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(

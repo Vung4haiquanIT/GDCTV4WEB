@@ -8,7 +8,6 @@ import {
   LogOut,
   MessageSquarePlus,
   Send,
-  Shield,
   TrendingUp,
   UserCheck,
   X,
@@ -52,7 +51,6 @@ export const CaNhanView: React.FC<CaNhanViewProps> = ({ onRequestLogin }) => {
     lessons,
     progressList,
     userExamResults,
-    firebaseStatus,
     logout,
     updateAvatar,
     resetAvatar,
@@ -156,7 +154,7 @@ export const CaNhanView: React.FC<CaNhanViewProps> = ({ onRequestLogin }) => {
               className="w-24 h-24 rounded-full object-cover border-3 border-[#D4AF37] shadow-md"
             />
           ) : (
-            <Vung4LogoBadge size={96} className="border-3 border-[#D4AF37] shadow-md" />
+            <Vung4LogoBadge size={96} />
           )}
           {isAuthenticated && (
             <button
@@ -183,9 +181,6 @@ export const CaNhanView: React.FC<CaNhanViewProps> = ({ onRequestLogin }) => {
               <div className="flex flex-wrap justify-center sm:justify-start gap-2 pt-1">
                 <span className="px-2.5 py-0.5 rounded-full bg-red-50 text-[#B91C1C] text-[11px] font-bold">
                   Đối tượng: {userDoc?.targetGroup || 'Đồng chí'}
-                </span>
-                <span className="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-[11px] font-bold inline-flex items-center gap-1">
-                  <Shield className="w-3 h-3" /> {firebaseStatus}
                 </span>
               </div>
             </>

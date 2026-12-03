@@ -36,7 +36,7 @@ export const LoginModal: React.FC<LoginModalProps> = ({ isOpen, onClose, warning
       <div className="w-full max-w-md rounded-2xl bg-white shadow-2xl border border-gray-100 overflow-hidden animate-in fade-in zoom-in-95 duration-150">
         <div className="bg-gradient-to-r from-[#B91C1C] to-[#0F2C59] px-6 py-5 text-white flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <Vung4LogoBadge size={44} className="border-2 border-[#D4AF37]" />
+            <Vung4LogoBadge size={44} />
             <div>
               <h2 className="text-lg font-bold leading-tight">Đăng nhập GDCT V4</h2>
               <p className="text-xs text-white/80">Đồng bộ tài khoản từ Web Quản trị Vùng 4</p>
